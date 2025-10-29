@@ -1,0 +1,8 @@
+github.com/go-sam/colours v0.0.0-20251024160013-0182101383f4 h1:8+XiiX5jqNZmCTajO2gf32BYcr2Uv10lYDvOY4keunA=
+github.com/go-sam/colours v0.0.0-20251024160013-0182101383f4/go.mod h1:z2W9NjSojY2ciVxOcWuJVvbTCTljyYMmuIOIrdAixbA=
+github.com/go-sam/typewriter v0.0.0-20251024150610-13086a19ba87 h1:j4CCJ0YL4kQvxKij5hpvWSnIHD4tqQeQ5q58DdP4zkM=
+github.com/go-sam/typewriter v0.0.0-20251024150610-13086a19ba87/go.mod h1:iRZGRgYprIT68J9IpzPyW4wF8r1pTJk1GOOw6Nr0Bhc=
+github.com/go-sam/utils v0.0.0-20251029175615-2fb43309221d h1:S17XXLZjtPakEuWQbsQwA+d30FheCY7MsZN4W1Juwzo=
+github.com/go-sam/utils v0.0.0-20251029175615-2fb43309221d/go.mod h1:OgYer87fjCeFs2GQySK7ivrY5vLvoAmrRwmyJYpRI2c=
+github.com/kpechenenko/rword v0.0.4 h1:kwPwwx+gkGemHigIk1conGDijHWJs+lErl9g3KJQVMg=
+github.com/kpechenenko/rword v0.0.4/go.mod h1:xOh1FRoUbuuaUR25Bljbza63hhpqu8lvqAJ3NVdlm6M=
